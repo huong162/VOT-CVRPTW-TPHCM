@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Nếu sử dụng mã nguồn hoặc dữ liệu này, vui lòng trích dẫn bài báo."
+title: "VOT–CVRPTW TP. Hồ Chí Minh: mã nguồn và dữ liệu kết quả"
+authors:
+  - family-names: "Nguyễn"
+    given-names: "Thị Lan Hương"
+    affiliation: "Ban Công nghệ số, Trường Đại học Giao thông vận tải TP. Hồ Chí Minh"
+    email: "huongntl@ut.edu.vn"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: MIT

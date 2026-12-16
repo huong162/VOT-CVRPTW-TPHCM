@@ -15,6 +15,7 @@ Mã nguồn, dữ liệu kết quả và hình vẽ của bài báo:
 | `results/tables/do_lech_duong_di.csv` | Tỷ lệ cặp điểm đổi đường đi và mức đánh đổi quãng đường – thời gian |
 | `results/tables/Bang*.csv`, `results/results.json` | Các bảng tổng hợp dùng trong bài |
 | `scripts/ve_hinh_5_7.py` | Vẽ lại Hình 5 và Hình 7 từ `ket_qua_chi_tiet.csv` |
+| `scripts/ve_hinh1.py` | Vẽ Hình 1 (khung nghiên cứu), font Times New Roman, xuất PNG và SVG |
 | `figures/` | Hình 1–7 của bài báo |
 
 ## Tái lập kết quả

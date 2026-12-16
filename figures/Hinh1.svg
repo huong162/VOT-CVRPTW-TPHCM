@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="390.24pt" height="198pt" viewBox="0 0 390.24 198" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T11:20:00.431135</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 198 
+L 390.24 198 
+L 390.24 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.2 56.88 
+L 108 56.88 
+Q 111.6 56.88 111.6 53.28 
+L 111.6 11.52 
+Q 111.6 7.92 108 7.92 
+L 7.2 7.92 
+Q 3.6 7.92 3.6 11.52 
+L 3.6 53.28 
+Q 3.6 56.88 7.2 56.88 
+z
+" clip-path="url(#p881537d361)" style="fill: #dceaf7; stroke: #333333; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 7.2 120.24 
+L 108 120.24 
+Q 111.6 120.24 111.6 116.64 
+L 111.6 79.2 
+Q 111.6 75.6 108 75.6 
+L 7.2 75.6 
+Q 3.6 75.6 3.6 79.2 
+L 3.6 116.64 
+Q 3.6 120.24 7.2 120.24 
+z
+" clip-path="url(#p881537d361)" style="fill: #dceaf7; stroke: #333333; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 7.2 189.36 
+L 108 189.36 
+Q 111.6 189.36 111.6 185.76 
+L 111.6 148.32 
+Q 111.6 144.72 108 144.72 
+L 7.2 144.72 
+Q 3.6 144.72 3.6 148.32 
+L 3.6 185.76 
+Q 3.6 189.36 7.2 189.36 
+z
+" clip-path="url(#p881537d361)" style="fill: #dceaf7; stroke: #333333; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 130.32 90 
+L 245.52 90 
+Q 249.12 90 249.12 86.4 
+L 249.12 11.52 
+Q 249.12 7.92 245.52 7.92 
+L 130.32 7.92 
+Q 126.72 7.92 126.72 11.52 
+L 126.72 86.4 
+Q 126.72 90 130.32 90 
+z
+" clip-path="url(#p881537d361)" style="fill: #fcefd6; stroke: #333333; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 130.32 189.36 
+L 245.52 189.36 
+Q 249.12 189.36 249.12 185.76 
+L 249.12 135.36 
+Q 249.12 131.76 245.52 131.76 
+L 130.32 131.76 
+Q 126.72 131.76 126.72 135.36 
+L 126.72 185.76 
+Q 126.72 189.36 130.32 189.36 
+z
+" clip-path="url(#p881537d361)" style="fill: #ddf3e4; stroke: #333333; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 270 81.36 
+L 383.04 81.36 
+Q 386.64 81.36 386.64 77.76 
+L 386.64 11.52 
+Q 386.64 7.92 383.04 7.92 
+L 270 7.92 
+Q 266.4 7.92 266.4 11.52 
+L 266.4 77.76 
+Q 266.4 81.36 270 81.36 
+z
+" clip-path="url(#p881537d361)" style="fill: #f6c9c5; stroke: #333333; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 270 189.36 
+L 383.04 189.36 
+Q 386.64 189.36 386.64 185.76 
+L 386.64 108 
+Q 386.64 104.4 383.04 104.4 
+L 270 104.4 
+Q 266.4 104.4 266.4 108 
+L 266.4 185.76 
+Q 266.4 189.36 270 189.36 
+z
+" clip-path="url(#p881537d361)" style="fill: #e8e0f2; stroke: #333333; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 111.6 32.4 
+Q 119.16 28.368 125.832149 24.80952 
+" clip-path="url(#p881537d361)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 121.80862 24.915403 
+L 125.832149 24.80952 
+L 123.502738 28.091873 
+z
+" clip-path="url(#p881537d361)" style="fill: #111111; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 111.6 97.92 
+Q 119.16 85.752 126.188974 74.438699 
+" clip-path="url(#p881537d361)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 122.760184 76.546636 
+L 126.188974 74.438699 
+L 125.818049 78.446494 
+z
+" clip-path="url(#p881537d361)" style="fill: #111111; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 187.92 90 
+Q 187.92 110.88 187.92 130.753769 
+" clip-path="url(#p881537d361)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 189.72 127.153769 
+L 187.92 130.753769 
+L 186.12 127.153769 
+z
+" clip-path="url(#p881537d361)" style="fill: #111111; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 111.6 167.04 
+Q 119.16 163.8 125.795128 160.956374 
+" clip-path="url(#p881537d361)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 121.777151 160.720022 
+L 125.795128 160.956374 
+L 123.195261 164.028944 
+z
+" clip-path="url(#p881537d361)" style="fill: #111111; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 249.12 146.16 
+Q 257.76 100.908 266.211289 56.644376 
+" clip-path="url(#p881537d361)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 263.768072 59.842922 
+L 266.211289 56.644376 
+L 267.304195 60.518077 
+z
+" clip-path="url(#p881537d361)" style="fill: #111111; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 249.12 169.2 
+Q 257.76 155.916 265.851375 143.475511 
+" clip-path="url(#p881537d361)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 262.379636 145.511937 
+L 265.851375 143.475511 
+L 265.397473 147.474757 
+z
+" clip-path="url(#p881537d361)" style="fill: #111111; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="57.6" y="18.453842" transform="rotate(-0 57.6 18.453842)">Mạng đường có hướng</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="57.6" y="29.103865" transform="rotate(-0 57.6 29.103865)">OpenStreetMap (OSMnx):</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="57.6" y="39.888029" transform="rotate(-0 57.6 39.888029)">thành phần liên thông</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="57.6" y="50.544029" transform="rotate(-0 57.6 50.544029)">mạnh lớn nhất</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="57.6" y="89.424029" transform="rotate(-0 57.6 89.424029)">Tốc độ theo cấp đường,</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="57.6" y="100.082686" transform="rotate(-0 57.6 100.082686)">2 kịch bản: ngoài cao điểm</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="57.6" y="110.738686" transform="rotate(-0 57.6 110.738686)">và cao điểm</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="57.6" y="158.421842" transform="rotate(-0 57.6 158.421842)">Sinh bài toán CVRPTW:</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="57.6" y="169.200029" transform="rotate(-0 57.6 169.200029)">kho, khách hàng, nhu cầu,</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="57.6" y="179.858686" transform="rotate(-0 57.6 179.858686)">cửa sổ thời gian (seed)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="187.92" y="24.557061" transform="rotate(-0 187.92 24.557061)">Với mỗi mức VOT θ:</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: start" x="140.858437" y="35.013842" transform="rotate(-0 140.858437 35.013842)">chi phí cung g = c</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: start" x="202.097812" y="36.786258" transform="rotate(-0 202.097812 36.786258)">km</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: start" x="209.770312" y="35.030443" transform="rotate(-0 209.770312 35.030443)">·ℓ + θ·t</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="187.92" y="45.671834" transform="rotate(-0 187.92 45.671834)">Dijkstra trên mạng có hướng</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="187.92" y="56.327834" transform="rotate(-0 187.92 56.327834)">→ ma trận chi phí,</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="187.92" y="66.981842" transform="rotate(-0 187.92 66.981842)">quãng đường, thời gian,</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="187.92" y="77.637842" transform="rotate(-0 187.92 77.637842)">đường đi O–D</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="187.92" y="152.064029" transform="rotate(-0 187.92 152.064029)">Giải CVRPTW bằng OR-Tools</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="187.92" y="162.591865" transform="rotate(-0 187.92 162.591865)">(Guided Local Search),</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="187.92" y="173.376029" transform="rotate(-0 187.92 173.376029)">khởi tạo ấm hai chiều</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="326.52" y="25.488029" transform="rotate(-0 326.52 25.488029)">Chỉ số đánh giá:</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="326.52" y="36.021842" transform="rotate(-0 326.52 36.021842)">quãng đường, thời gian,</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="326.52" y="46.802686" transform="rotate(-0 326.52 46.802686)">chi phí, số xe, tỷ lệ đổi</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="326.52" y="57.458686" transform="rotate(-0 326.52 57.458686)">đường đi, chỉ số thay đổi</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="326.52" y="67.991834" transform="rotate(-0 326.52 67.991834)">lộ trình</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="326.52" y="127.730686" transform="rotate(-0 326.52 127.730686)">Tổn thất khi bỏ qua VOT</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="326.52" y="138.384029" transform="rotate(-0 326.52 138.384029)">(so với phương án tối ưu</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="326.52" y="149.040029" transform="rotate(-0 326.52 149.040029)">theo quãng đường), phần do</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="326.52" y="159.573842" transform="rotate(-0 326.52 159.573842)">chọn lại đường đi</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif'; text-anchor: middle" x="326.52" y="170.231834" transform="rotate(-0 326.52 170.231834)">và độ co giãn</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p881537d361">
+   <rect x="0" y="0" width="390.24" height="198"/>
+  </clipPath>
+ </defs>
+</svg>
